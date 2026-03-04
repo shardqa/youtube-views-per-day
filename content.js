@@ -337,7 +337,8 @@
       "ytd-compact-video-renderer, " +
       "ytd-video-renderer, " +
       "ytd-grid-video-renderer, " +
-      "ytd-playlist-video-renderer"
+      "ytd-playlist-video-renderer, " +
+      "yt-lockup-view-model"
     );
 
     var processed = 0;
