@@ -25,6 +25,12 @@
     setTimeout(ns.processAllCards, 1000);
   });
   try {
+    if (ns.loadSettings) {
+      ns.loadSettings().then(function () {
+        ns.refreshAllBadges();
+      });
+    }
+
     if (location.pathname.startsWith("/watch")) ns.processWatchPageWithRetry();
     setTimeout(ns.processAllCards, 1500);
     ns.setupObservers();

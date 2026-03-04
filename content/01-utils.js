@@ -18,8 +18,9 @@
   };
 
   ns.getColorClass = function (viewsPerDay) {
-    if (viewsPerDay >= 50000) return "vpd-high";
-    if (viewsPerDay >= 10000) return "vpd-medium";
+    var cfg = ns.settings || ns.DEFAULT_SETTINGS || { mediumMin: 10000, highMin: 50000 };
+    if (viewsPerDay >= cfg.highMin) return "vpd-high";
+    if (viewsPerDay >= cfg.mediumMin) return "vpd-medium";
     return "vpd-low";
   };
 })();

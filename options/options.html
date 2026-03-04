@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <title>YT Views/Day - Configurações</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <style>
+      body {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+        margin: 24px;
+        color: #222;
+      }
+      h1 {
+        font-size: 20px;
+        margin: 0 0 16px;
+      }
+      .field {
+        margin-bottom: 14px;
+      }
+      label {
+        display: block;
+        font-weight: 600;
+        margin-bottom: 6px;
+      }
+      input[type="number"] {
+        width: 220px;
+        padding: 8px;
+        font-size: 14px;
+      }
+      .hint {
+        font-size: 12px;
+        color: #666;
+        margin-top: 4px;
+      }
+      button {
+        margin-top: 12px;
+        padding: 8px 14px;
+        font-size: 14px;
+      }
+      #status {
+        margin-top: 10px;
+        font-size: 13px;
+        color: #0a7a0a;
+      }
+      #error {
+        margin-top: 10px;
+        font-size: 13px;
+        color: #b00020;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Configuração de Cores</h1>
+    <div class="field">
+      <label for="mediumMin">Médio (amarelo) a partir de:</label>
+      <input id="mediumMin" type="number" min="1" step="1" />
+      <div class="hint">Exemplo: 10000 views/dia</div>
+    </div>
+    <div class="field">
+      <label for="highMin">Alto (verde) a partir de:</label>
+      <input id="highMin" type="number" min="1" step="1" />
+      <div class="hint">Precisa ser maior que o valor de Médio</div>
+    </div>
+    <button id="saveBtn" type="button">Salvar</button>
+    <div id="status"></div>
+    <div id="error"></div>
+    <script src="options.js"></script>
+  </body>
+</html>

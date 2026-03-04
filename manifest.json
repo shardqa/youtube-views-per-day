@@ -3,6 +3,7 @@
   "name": "YouTube Views Per Day",
   "version": "1.0.0",
   "description": "Mostra a média de visualizações por dia em vídeos do YouTube para identificar vídeos com tração.",
+  "permissions": ["storage"],
   "content_scripts": [
     {
       "matches": [
@@ -10,6 +11,7 @@
       ],
       "js": [
         "content/00-core.js",
+        "content/08-settings.js",
         "content/01-utils.js",
         "content/02-parsers.js",
         "content/03-watch-extract.js",
@@ -23,6 +25,10 @@
       "run_at": "document_idle"
     }
   ],
+  "options_ui": {
+    "page": "options/options.html",
+    "open_in_tab": true
+  },
   "icons": {},
   "browser_specific_settings": {
     "gecko": {

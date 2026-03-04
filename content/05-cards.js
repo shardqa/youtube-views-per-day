@@ -14,6 +14,7 @@
       card.querySelector("#metadata-line") ||
       card.querySelector("yt-lockup-metadata-view-model");
     if (!metaContainer) return;
+    if (metaContainer.querySelector("." + ns.CARD_BADGE_CLASS)) return;
 
     var spans = metaContainer.querySelectorAll("span");
     if (spans.length < 2) return;
