@@ -8,7 +8,17 @@
       "matches": [
         "*://*.youtube.com/*"
       ],
-      "js": ["content.js"],
+      "js": [
+        "content/00-core.js",
+        "content/01-utils.js",
+        "content/02-parsers.js",
+        "content/03-watch-extract.js",
+        "content/03-watch-date.js",
+        "content/04-watch-process.js",
+        "content/05-cards.js",
+        "content/06-observer.js",
+        "content/07-navigation-init.js"
+      ],
       "css": ["styles.css"],
       "run_at": "document_idle"
     }
