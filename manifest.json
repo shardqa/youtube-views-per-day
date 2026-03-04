@@ -1,7 +1,7 @@
 {
   "manifest_version": 2,
   "name": "YouTube Views Per Day",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Mostra a média de visualizações por dia em vídeos do YouTube para identificar vídeos com tração.",
   "permissions": ["storage"],
   "content_scripts": [
