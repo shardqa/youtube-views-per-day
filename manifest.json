@@ -1,0 +1,23 @@
+{
+  "manifest_version": 2,
+  "name": "YouTube Views Per Day",
+  "version": "1.0.0",
+  "description": "Mostra a média de visualizações por dia em vídeos do YouTube para identificar vídeos com tração.",
+  "content_scripts": [
+    {
+      "matches": [
+        "*://*.youtube.com/*"
+      ],
+      "js": ["content.js"],
+      "css": ["styles.css"],
+      "run_at": "document_idle"
+    }
+  ],
+  "icons": {},
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "youtube-views-per-day@extension",
+      "strict_min_version": "57.0"
+    }
+  }
+}
